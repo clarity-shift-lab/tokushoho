@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Inner Reset 14Days 購入ページ｜Clarity Shift Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Noto+Sans+JP:wght@400;500;700&family=Roboto:wght@400&display=swap">
+<style>
+:root{--bg:#f4f3f1;--card:#fff;--ink:#333;--tx:#606060;--mu:#9a9a9a;--line:#e6e4df;--blue:#c9d9e7;--deep:#4f6d86;
+--g:"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;--c:"Caveat",cursive;--r:"Roboto","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--g);font-size:14px;line-height:1.9;letter-spacing:.03em;-webkit-font-smoothing:antialiased}
+a{color:var(--deep)}
+p,dd,label span{text-wrap:pretty}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px 48px}
+.hd{position:relative;overflow:hidden;margin:12px 12px 0;height:440px;border-radius:22px;text-align:center;padding-top:118px}
+.hd .ph{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1769321946311-0e2318a16640?w=900&q=75&auto=format&fit=crop") center 78%/cover no-repeat;filter:saturate(.45) brightness(1.06) contrast(.88)}
+.hd .ph::after{content:"";position:absolute;inset:0;background:rgba(170,190,205,.16)}
+.hd .f{position:absolute;width:auto;display:block}
+.hd .f1{height:96px;left:13%;bottom:54px}
+.hd .f2{height:78px;left:46%;bottom:64px;transform:translateX(-50%)}
+.hd .f3{height:92px;right:12%;bottom:40px}
+.hd .f{opacity:0;animation:fIn 1.4s ease-out forwards,walkL 9s cubic-bezier(.25,.6,.3,1) forwards}
+.hd .f1{animation-delay:.3s,.3s}
+.hd .f2{animation-name:fIn,walkU;animation-delay:.8s,.8s}
+.hd .f3{animation-name:fIn,walkR;animation-delay:1.3s,1.3s}
+@keyframes fIn{to{opacity:1}}
+@keyframes walkL{from{translate:14px 0}to{translate:-14px 0}}
+@keyframes walkR{from{translate:-14px 0}to{translate:14px 0}}
+@keyframes walkU{from{translate:0 6px;scale:1.04}to{translate:0 -4px;scale:.97}}
+@media (prefers-reduced-motion:reduce){.hd .f{animation:fIn .6s ease-out forwards}}
+.hd .en,.hd .ja{position:relative}
+.hd .en{font:500 30px/1 var(--c);color:#fff;text-shadow:0 1px 8px rgba(60,90,120,.18)}
+.hd .ja{font:500 12px/1 var(--g);letter-spacing:.2em;color:#fff;margin-top:10px}
+
+
+
+.card{background:var(--card);border-radius:22px;padding:26px 22px;margin-top:-14px;position:relative;text-align:center;box-shadow:0 10px 30px rgba(60,80,100,.06)}
+.card h1{font:700 20px/1.5 var(--g);letter-spacing:.04em}
+.card .sub{font:500 12.5px/1.8 var(--g);color:var(--tx);margin-top:4px}
+.price{margin-top:14px;font:400 40px/1 var(--r);letter-spacing:-.01em}
+.price small{font:500 12px/1 var(--g);color:var(--tx);margin-left:4px;letter-spacing:.04em}
+.pay{display:inline-block;margin-top:14px;padding:6px 14px;border-radius:999px;background:var(--bg);font:500 12px/1.7 var(--g);color:var(--tx)}
+.go{display:block;margin-top:18px;padding:15px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font:700 14px/1.5 var(--g);letter-spacing:.08em}
+.sec{margin-top:34px}
+.sec h2{text-align:center;font:500 13px/1.5 var(--g);letter-spacing:.12em;color:#606060}
+.sec h2 .e{display:block;font:500 30px/1 var(--c);color:#606060;letter-spacing:.02em;margin-bottom:6px}
+.sec .lead{text-align:center;font:500 12px/1.8 var(--g);color:var(--tx);margin-top:6px}
+dl{margin-top:16px;background:var(--card);border-radius:20px;padding:6px 18px}
+dl div{display:grid;grid-template-columns:5.6em 1fr;gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}
+dl div:last-child{border-bottom:0}
+dt{font:700 12px/1.8 var(--g);color:var(--ink)}
+dd{font:500 12px/1.8 var(--g);color:var(--tx)}
+.chk{margin-top:16px;background:var(--card);border-radius:20px;padding:20px 18px;display:grid;gap:12px}
+.chk label{display:grid;grid-template-columns:26px 1fr;gap:8px;align-items:start;font:500 12.5px/1.8 var(--g);cursor:pointer}
+.chk input{appearance:none;-webkit-appearance:none;width:22px;height:22px;margin-top:1px;border:1.4px solid var(--ink);border-radius:6px;background:#fff;display:grid;place-content:center;cursor:pointer}
+.chk input:checked{background:var(--ink)}
+.chk input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.chk input:focus-visible{outline:2px solid var(--deep);outline-offset:2px}
+.all{font:700 12.5px/1 var(--g);color:var(--deep);background:none;border:1px dashed var(--deep);border-radius:999px;padding:9px 14px;justify-self:center;cursor:pointer}
+.buy{display:block;word-break:keep-all;margin-top:4px;padding:16px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;text-align:center;font:700 15px/1.5 var(--g);letter-spacing:.06em;transition:opacity .2s}
+.buy[aria-disabled="true"]{opacity:.28;pointer-events:none}
+.hint{text-align:center;font:500 11px/1.7 var(--g);color:var(--mu)}
+.after{margin-top:34px;text-align:center;background:var(--card);border-radius:20px;padding:22px 18px}
+.after p{font:500 12.5px/1.9 var(--g);color:var(--tx);word-break:keep-all;overflow-wrap:anywhere}
+.after p b{color:var(--ink)}
+.line{display:inline-block;margin-top:14px;padding:11px 22px;border:1.2px solid var(--ink);border-radius:999px;color:var(--ink);text-decoration:none;font:700 13px/1 var(--g)}
+footer{margin-top:40px;text-align:center}
+footer .links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px}
+footer .links a{font:500 11px/1.8 var(--g);color:var(--tx)}
+footer .cp{font:500 10px/1 var(--r);letter-spacing:.12em;color:var(--mu);margin-top:16px}
+</style></head><body>
+<header class="hd">
+  <div class="ph" aria-hidden="true"></div>
+  <p class="en">Inner Reset 14Days</p>
+  <p class="ja">- ご購入ページ -</p>
+  <img class="f f1" src="https://storage.googleapis.com/studio-design-asset-files/projects/4BqN9Vp5Or/s-800x800_v-fs_webp_908586ae-a637-4e0f-8d0e-5b23af8d333c_small.webp" alt="" aria-hidden="true">
+  <img class="f f2" src="https://storage.googleapis.com/studio-design-asset-files/projects/4BqN9Vp5Or/s-800x800_v-fs_webp_7a157561-5005-47c0-bd8a-6891b4df45d9_small.webp" alt="" aria-hidden="true">
+  <img class="f f3" src="https://storage.googleapis.com/studio-design-asset-files/projects/4BqN9Vp5Or/s-800x800_v-fs_webp_31409d15-5417-4611-809b-42b9c60eac93_small.webp" alt="" aria-hidden="true">
+</header>
+<div class="wrap">
+  <section class="card">
+    <h1>Inner Reset 14Days</h1>
+    <p class="sub">14日間の動画（全14本・合計約85分）</p>
+    <p class="price">3,980<small>円（税込）</small></p>
+    <p class="pay">クレジットカード・PayPay</p>
+    <a class="go" href="#buy">ご購入の手続きへ</a>
+  </section>
+
+  <section class="sec">
+    <h2><span class="e">Check</span>- ご購入内容 -</h2>
+    <dl>
+      <div><dt>内容</dt><dd>内面・考え方をテーマとした、14日間の動画です。ワークシートはありません。ご質問は、公式LINEで受け付けます。</dd></div>
+      <div><dt>お支払い</dt><dd>クレジットカード決済又はPayPay（いずれも一括払い）。決済画面でのお支払いの完了時にお支払いいただきます。利用できるカードブランドとお支払方法は、決済画面に表示します（PayPayは表示される場合に限ります）。</dd></div>
+      <div><dt>追加の費用</dt><dd>通信料のみです。決済手数料はいただきません。</dd></div>
+      <div><dt>お届け</dt><dd>お支払いの確認後、原則として翌営業日までに、公式LINEで視聴用URLをお送りします。1本目から順に、1日1本ずつ視聴できるようになります。</dd></div>
+      <div><dt>視聴期間</dt><dd>期限はありません。ストリーミングのみで、視聴できるのはご本人だけです（URLの共有・転載はできません）。</dd></div>
+      <div><dt>返品・返金</dt><dd>視聴できる状態になった動画は、返品・返金できません。まだ視聴できる状態になっていない動画の代金は、お申し出により返金します。視聴用URLの送付前の取消しは、全額を返金します。不具合で視聴できないときは、再送などで提供し、できないときは返金します。クーリング・オフは適用されません。</dd></div>
+      <div><dt>申込期間</dt><dd>申込期間・販売数の制限はありません。</dd></div>
+      <div><dt>販売事業者</dt><dd>花堂 尊光（屋号 Clarity Shift Lab）。くわしくは<a href="https://clarity-shift-lab.github.io/tokushoho/14days.html">特定商取引法に基づく表記</a>をご確認ください。</dd></div>
+    </dl>
+  </section>
+
+  <section class="sec" id="buy">
+    <h2><span class="e">Purchase</span>- ご購入の手続き -</h2>
+    <p class="lead">4つすべてにチェックすると、ご購入に進めます。</p>
+    <div class="chk">
+      <label><input type="checkbox" class="ck"><span><a href="https://clarity-shift-lab.github.io/tokushoho/14days-terms.html" target="_blank" rel="noopener">利用規約</a>に同意します。</span></label>
+      <label><input type="checkbox" class="ck"><span><a href="https://clarity-shift-lab.github.io/privacy/" target="_blank" rel="noopener">プライバシーポリシー</a>に同意します。</span></label>
+      <label><input type="checkbox" class="ck"><span><a href="https://clarity-shift-lab.github.io/privacy/#a11" target="_blank" rel="noopener">プライバシーポリシー第11条・別表</a>を確認し、外国の事業者のサービスの利用（個人データの外国にある第三者への提供）に同意します。</span></label>
+      <label><input type="checkbox" class="ck"><span>満18歳以上です。又は、満18歳未満で、保護者（親権者）の同意を得ています。</span></label>
+      <a class="buy" id="buyBtn" href="https://buy.stripe.com/5kQdR9etI7Kx2fzfU68IU04" aria-disabled="true">3,980円（税込）で購入する</a>
+      <p class="hint" id="hint">決済画面（Stripe）に移動します。</p>
+    </div>
+  </section>
+
+  <section class="after">
+    <p><b>ご購入のあとに</b><br>公式LINEに「14Daysを購入しました」と、決済画面で入力した<wbr>お名前をお送りください。</p>
+    <a class="line" href="https://line.me/R/ti/p/@585sfqhv">公式LINEを開く</a>
+  </section>
+
+  <footer>
+    <div class="links"><a href="https://clarity-shift-lab.github.io/tokushoho/14days.html">特定商取引法に基づく表記</a><a href="https://clarity-shift-lab.github.io/tokushoho/14days-terms.html">利用規約</a><a href="https://clarity-shift-lab.github.io/privacy/">プライバシーポリシー</a></div>
+    <p class="cp">© CLARITY SHIFT LAB</p>
+  </footer>
+</div>
+<script>
+(function(){var cks=[].slice.call(document.querySelectorAll('.ck')),b=document.getElementById('buyBtn');
+function up(){var ok=cks.every(function(c){return c.checked});b.setAttribute('aria-disabled',ok?'false':'true')}
+cks.forEach(function(c){c.addEventListener('change',up)});b.addEventListener('click',function(e){if(b.getAttribute('aria-disabled')==='true')e.preventDefault()});up()})();
+</script>
+</body></html>
